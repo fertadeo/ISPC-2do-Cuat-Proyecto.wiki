@@ -16,6 +16,12 @@ Se deciden dos opciones de proyecto para su evaluación por parte de los docente
 * Tinder de mascotas.
 
 
+Se resuelve mediante votación que las opciones elegidas serán:
+
+1) Sistema Admin para Biblioteca.
+2) Sistema de Control de Ingreso y Egreso de Personal.
+
+Se completa el formulario para enviar a la institución, quienes definirán el proyecto final a realizar.
 
 
 
