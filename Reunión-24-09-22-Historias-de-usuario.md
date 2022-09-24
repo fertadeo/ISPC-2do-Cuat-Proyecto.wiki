@@ -15,4 +15,4 @@ En la reunión se determina los siguientes puntos.
 
 
 
-IMPORTANTE: ## ** Las issues deben estar asignadas para la finalizacion del Sprint 0 3/10/22**
+IMPORTANTE: ##  Las issues deben estar asignadas para la finalizacion del Sprint 0 3/10/22
