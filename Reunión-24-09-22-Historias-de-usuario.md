@@ -12,3 +12,7 @@ En la reunión se determina los siguientes puntos.
    Ejemplo: a partir de la rama frontend crear FernandoTadeo.FrontEnd (utilizar la siguiente nomenclatura: NombreApellido.RamaOrigen)
 
 - **Cada participante debe escribir en el documento mencionado** en el punto 1 del drive, **3 US (historias de usuario)** para luego compartirlo con el grupo para empezar a desarrollar el proyecto. 
+
+
+
+IMPORTANTE: ## ** Las issues deben estar asignadas para la finalizacion del Sprint 0 3/10/22**
