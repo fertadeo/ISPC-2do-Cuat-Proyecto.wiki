@@ -12,7 +12,7 @@ En la reunión de hoy se discute lo siguiente:
 Se avisa a quienes no pudieron participar que deben ponerse al día con las issues e historia restantes.
 
 **IMPORTANTE**: 
-Rama principal la main(nadie debe hacer push)
+Rama principal la main (nadie debe hacer push)
 
 --->le sigue la Develop(acá solo hacer push desde backend y desde frontend)
 
