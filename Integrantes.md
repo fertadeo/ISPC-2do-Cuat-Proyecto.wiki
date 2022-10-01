@@ -1,3 +1,9 @@
 Lista integrantes grupo:
+- Alari, Marina - Usuario: MarinaCelesteAlari
+- García, Cynthya - 
+- García, Juan Pablo - 
 - García Rivas, Carolina - Usuario: CarolinaGarciaRivas
 - Nabia, Mariela - Usuario: Meripip
+- Pinto, Eduardo  - Usuario: EduRePiN
+- Tadeo, Fernando - 
+- Valtorta, Leonardo -
