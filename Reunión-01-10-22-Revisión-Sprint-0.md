@@ -13,6 +13,8 @@ Se avisa a quienes no pudieron participar que deben ponerse al día con las issu
 
 **IMPORTANTE**: 
 Rama principal la main(nadie debe hacer push)
+
 --->le sigue la Develop(acá solo hacer push desde backend y desde frontend)
+
 --->cada integrante hacer push a frontend o backend segun corresponda
 
