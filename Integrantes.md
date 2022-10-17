@@ -5,5 +5,7 @@ Lista integrantes grupo:
 - García Rivas, Carolina - Usuario: CarolinaGarciaRivas
 - Nabia, Mariela - Usuario: Meripip
 - Pinto, Eduardo  - Usuario: EduRePiN
+- Navarrete, Romina -
 - Tadeo, Fernando - 
 - Valtorta, Leonardo -
+
