@@ -6,6 +6,6 @@ Lista integrantes grupo:
 - Nabia, Mariela - Usuario: Meripip
 - Pinto, Eduardo  - Usuario: EduRePiN
 - Navarrete, Romina -
-- Tadeo, Fernando - 
+- Tadeo, Fernando - fertadeo
 - Valtorta, Leonardo -
 
